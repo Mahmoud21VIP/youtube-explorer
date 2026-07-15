@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="thumbnail_width">140dp</dimen>
+    <dimen name="thumbnail_height">90dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+</resources>

@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+/.claude
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# Default ignored files
+/shelf/
+/workspace.xml
